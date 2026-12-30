@@ -1,0 +1,8 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Kevin Vasquez · Portfolio hub</title>
+<link rel="stylesheet" href="style.css"><script defer src="app.js"></script><body>
+<main><header><div class=brand><b class=logo>KV</b> Portfolio hub</div><div class=row><button onclick="profile()">Profile</button><button class=primary id=count onclick="review()"></button></div></header>
+<section><div><small>01 &nbsp; / &nbsp; CREATIVE ARCHIVE &nbsp; ✳ &nbsp; NEW YORK</small><h1>Kevin <i>Vasquez</i></h1><p>Motion design &nbsp;·&nbsp; Web &nbsp;·&nbsp; Illustration &nbsp;·&nbsp; Fashion</p></div><div class="bloom" aria-hidden="true"><svg viewBox="-180 -180 360 360" id="art"></svg></div></section>
+<div class="bar"><nav id=tabs></nav><div class=tools><input id=q type=search placeholder="Search archive" aria-label=Search><button class=primary onclick="edit(-1)">＋ Add entry</button></div></div>
+<div class="caption"><small id=total></small><div><button id=mode onclick="switchView()"></button></div></div><div id=list></div><footer><p id=status>Selections and edits stay in this browser. Back up before switching devices.</p><div class=row><button onclick="backup()">Save backup</button><button onclick="$('file').click()">Restore backup</button><input hidden type=file accept=".json" id=file><button onclick="clearSelection()">Clear selection</button></div></footer></main>
+<dialog id=modal></dialog><pre id=paper></pre>
+</body></html>
